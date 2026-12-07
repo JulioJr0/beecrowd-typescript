@@ -1,0 +1,70 @@
+# Beecrowd Algorithmic Solutions in TypeScript
+
+A structured collection of algorithmic, mathematical, and data structure problem solutions from **[Beecrowd](https://judge.beecrowd.com/)**, implemented in **TypeScript** with strict type-checking (`noUncheckedIndexedAccess`) and clean functional patterns.
+
+## Tech Stack
+
+* **Language:** TypeScript (Strict Mode)
+* **Runtime & Runner:** Node.js & [`tsx`](https://github.com/privatenumber/tsx)
+* **Input Handling:** Standard input (`fs.readFileSync(0, 'utf-8')`) for cross-platform compatibility across Linux, macOS, Windows, and Beecrowd's online judge.
+
+## Project Structure
+
+```text
+beecrowd-typescript/
+├── samples/            # Official input test cases grouped by category
+│   └── 01-beginner/
+├── src/                # TypeScript solutions grouped by Beecrowd category
+│   └── 01-beginner/
+├── package.json
+├── tsconfig.json
+└── README.md
+```
+
+## Getting Started
+
+1. **Clone the repository and install dependencies:**
+   ```bash
+   git clone https://github.com/JulioReyes/beecrowd-typescript.git
+   cd beecrowd-typescript
+   npm install
+   ```
+
+2. **Run a solution using an official sample input:**
+
+   * **Linux / macOS / Git Bash:**
+     ```bash
+     npx tsx src/01-beginner/1009-salary-with-bonus.ts < samples/01-beginner/1009-salary-with-bonus.txt
+     ```
+
+   * **Windows PowerShell:**
+     ```powershell
+     Get-Content samples/01-beginner/1009-salary-with-bonus.txt | npx tsx src/01-beginner/1009-salary-with-bonus.ts
+     ```
+
+3. **Run strict TypeScript type-checking:**
+   ```bash
+   npm run typecheck
+   ```
+
+## Solved Problems (9)
+
+### 01 - Beginner
+
+| # | Problem | Time Complexity | Space Complexity | Solution | Sample Input |
+| :-: | :--- | :-: | :-: | :-: | :-: |
+| 1009 | [Salary with Bonus](https://judge.beecrowd.com/en/problems/view/1009) | $O(1)$ | $O(1)$ | [Code](./src/01-beginner/1009-salary-with-bonus.ts) | [Input](./samples/01-beginner/1009-salary-with-bonus.txt) |
+| 1021 | [Banknotes and Coins](https://judge.beecrowd.com/en/problems/view/1021) | $O(1)$ | $O(1)$ | [Code](./src/01-beginner/1021-banknotes-and-coins.ts) | [Input](./samples/01-beginner/1021-banknotes-and-coins.txt) |
+| 1042 | [Simple Sort](https://judge.beecrowd.com/en/problems/view/1042) | $O(n \log n)$ | $O(n)$ | [Code](./src/01-beginner/1042-simple-sort.ts) | [Input](./samples/01-beginner/1042-simple-sort.txt) |
+| 1179 | [Array Fill IV](https://judge.beecrowd.com/en/problems/view/1179) | $O(n)$ | $O(1)$ | [Code](./src/01-beginner/1179-array-fill-iv.ts) | [Input](./samples/01-beginner/1179-array-fill-iv.txt) |
+| 1180 | [Lowest Number and Position](https://judge.beecrowd.com/en/problems/view/1180) | $O(n)$ | $O(n)$ | [Code](./src/01-beginner/1180-lowest-number-and-position.ts) | [Input](./samples/01-beginner/1180-lowest-number-and-position.txt) |
+| 1478 | [Square Matrix II](https://judge.beecrowd.com/en/problems/view/1478) | $O(n^2)$ | $O(n)$ | [Code](./src/01-beginner/1478-square-matrix-ii.ts) | [Input](./samples/01-beginner/1478-square-matrix-ii.txt) |
+| 2006 | [Identifying Tea](https://judge.beecrowd.com/en/problems/view/2006) | $O(n)$ | $O(n)$ | [Code](./src/01-beginner/2006-identifying-tea.ts) | [Input](./samples/01-beginner/2006-identifying-tea.txt) |
+| 2552 | [PãodeQuejoSweeper](https://judge.beecrowd.com/en/problems/view/2552) | $O(N \cdot M)$ | $O(N \cdot M)$ | [Code](./src/01-beginner/2552-cheesebreadsweeper.ts) | [Input](./samples/01-beginner/2552-cheesebreadsweeper.txt) |
+| 3162 | [Space Communication](https://judge.beecrowd.com/en/problems/view/3162) | $O(N^2)$ | $O(N)$ | [Code](./src/01-beginner/3162-space-communication.ts) | [Input](./samples/01-beginner/3162-space-communication.txt) |
+
+## Roadmap
+
+* [x] **Beginner:** Basic I/O, array manipulation, 2D grids, and Euclidean geometry.
+* [ ] **Strings:** Frequency maps, cipher algorithms, and character code manipulation.
+* [ ] **Ad-Hoc & Data Structures:** `Map`, `Set`, and hash-based lookups.

@@ -47,7 +47,7 @@ beecrowd-typescript/
    npm run typecheck
    ```
 
-## Solved Problems (9)
+## Solved Problems (10)
 
 ### 01 - Beginner
 
@@ -62,6 +62,12 @@ beecrowd-typescript/
 | 2006 | [Identifying Tea](https://judge.beecrowd.com/en/problems/view/2006) | $O(n)$ | $O(n)$ | [Code](./src/01-beginner/2006-identifying-tea.ts) | [Input](./samples/01-beginner/2006-identifying-tea.txt) |
 | 2552 | [PãodeQuejoSweeper](https://judge.beecrowd.com/en/problems/view/2552) | $O(N \cdot M)$ | $O(N \cdot M)$ | [Code](./src/01-beginner/2552-cheesebreadsweeper.ts) | [Input](./samples/01-beginner/2552-cheesebreadsweeper.txt) |
 | 3162 | [Space Communication](https://judge.beecrowd.com/en/problems/view/3162) | $O(N^2)$ | $O(N)$ | [Code](./src/01-beginner/3162-space-communication.ts) | [Input](./samples/01-beginner/3162-space-communication.txt) |
+
+### 03 - Strings
+
+| # | Problem | Time Complexity | Space Complexity | Solution | Sample Input |
+| :-: | :--- | :-: | :-: | :-: | :-: |
+| 1168 | [LED](https://judge.beecrowd.com/en/problems/view/1168) | $O(N \cdot L)$ | $O(L)$ | [Code](./src/03-strings/1168-led.ts) | [Input](./samples/03-strings/1168-led.txt) |
 
 ## Roadmap
 

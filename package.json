@@ -1,0 +1,14 @@
+{
+  "name": "beecrowd-typescript",
+  "version": "1.0.0",
+  "description": "Algorithmic problem solutions from Beecrowd implemented in TypeScript",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

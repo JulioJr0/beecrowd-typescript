@@ -13,9 +13,11 @@ A structured collection of algorithmic, mathematical, and data structure problem
 ```text
 beecrowd-typescript/
 ├── samples/            # Official input test cases grouped by category
-│   └── 01-beginner/
+│   ├── 01-beginner/
+│   └── 03-strings/
 ├── src/                # TypeScript solutions grouped by Beecrowd category
-│   └── 01-beginner/
+│   ├── 01-beginner/
+│   └── 03-strings/
 ├── package.json
 ├── tsconfig.json
 └── README.md
@@ -47,7 +49,7 @@ beecrowd-typescript/
    npm run typecheck
    ```
 
-## Solved Problems (10)
+## Solved Problems (11)
 
 ### 01 - Beginner
 
@@ -68,6 +70,7 @@ beecrowd-typescript/
 | # | Problem | Time Complexity | Space Complexity | Solution | Sample Input |
 | :-: | :--- | :-: | :-: | :-: | :-: |
 | 1168 | [LED](https://judge.beecrowd.com/en/problems/view/1168) | $O(N \cdot L)$ | $O(L)$ | [Code](./src/03-strings/1168-led.ts) | [Input](./samples/03-strings/1168-led.txt) |
+| 1253 | [Caesar Cipher](https://judge.beecrowd.com/en/problems/view/1253) | $O(N \cdot L)$ | $O(L)$ | [Code](./src/03-strings/1253-caesar-cipher.ts) | [Input](./samples/03-strings/1253-caesar-cipher.txt) |
 
 ## Roadmap
 

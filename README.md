@@ -49,7 +49,7 @@ beecrowd-typescript/
    npm run typecheck
    ```
 
-## Solved Problems (11)
+## Solved Problems (12)
 
 ### 01 - Beginner
 
@@ -71,6 +71,7 @@ beecrowd-typescript/
 | :-: | :--- | :-: | :-: | :-: | :-: |
 | 1168 | [LED](https://judge.beecrowd.com/en/problems/view/1168) | $O(N \cdot L)$ | $O(L)$ | [Code](./src/03-strings/1168-led.ts) | [Input](./samples/03-strings/1168-led.txt) |
 | 1253 | [Caesar Cipher](https://judge.beecrowd.com/en/problems/view/1253) | $O(N \cdot L)$ | $O(L)$ | [Code](./src/03-strings/1253-caesar-cipher.ts) | [Input](./samples/03-strings/1253-caesar-cipher.txt) |
+| 1255 | [Letter Frequency](https://judge.beecrowd.com/en/problems/view/1255) | $O(N \cdot L)$ | $O(1)$ | [Code](./src/03-strings/1255-letter-frequency.ts) | [Input](./samples/03-strings/1255-letter-frequency.txt) |
 
 ## Roadmap
 

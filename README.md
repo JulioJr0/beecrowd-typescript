@@ -23,6 +23,7 @@ beecrowd-typescript/
 ├── package.json
 ├── tsconfig.json
 └── README.md
+```
 
 ## Getting Started
 
@@ -60,7 +61,7 @@ beecrowd-typescript/
 | 1015 | [Distance Between Two Points](https://judge.beecrowd.com/en/problems/view/1015) | $O(1)$ | $O(1)$ | [Code](./src/01-beginner/1015-distance-between-two-points.ts) | [Input](./samples/01-beginner/1015-distance-between-two-points.txt) |
 | 1018 | [Banknotes](https://judge.beecrowd.com/en/problems/view/1018) | $O(1)$ | $O(1)$ | [Code](./src/01-beginner/1018-banknotes.ts) | [Input](./samples/01-beginner/1018-banknotes.txt) |
 | 1021 | [Banknotes and Coins](https://judge.beecrowd.com/en/problems/view/1021) | $O(1)$ | $O(1)$ | [Code](./src/01-beginner/1021-banknotes-and-coins.ts) | [Input](./samples/01-beginner/1021-banknotes-and-coins.txt) |
-| 1036 | [Bhaskaras Formula](https://judge.beecrowd.com/en/problems/view/1036) | $O(1)$ | $O(1)$ | [Code](./src/01-beginner/1036-bhaskaras-formula.ts) | [Input](./samples/01-beginner/1036-bhaskaras-formula.txt) |
+| 1036 | [Bhaskara's Formula](https://judge.beecrowd.com/en/problems/view/1036) | $O(1)$ | $O(1)$ | [Code](./src/01-beginner/1036-bhaskaras-formula.ts) | [Input](./samples/01-beginner/1036-bhaskaras-formula.txt) |
 | 1042 | [Simple Sort](https://judge.beecrowd.com/en/problems/view/1042) | $O(n \log n)$ | $O(n)$ | [Code](./src/01-beginner/1042-simple-sort.ts) | [Input](./samples/01-beginner/1042-simple-sort.txt) |
 | 1179 | [Array Fill IV](https://judge.beecrowd.com/en/problems/view/1179) | $O(n)$ | $O(1)$ | [Code](./src/01-beginner/1179-array-fill-iv.ts) | [Input](./samples/01-beginner/1179-array-fill-iv.txt) |
 | 1180 | [Lowest Number and Position](https://judge.beecrowd.com/en/problems/view/1180) | $O(n)$ | $O(n)$ | [Code](./src/01-beginner/1180-lowest-number-and-position.ts) | [Input](./samples/01-beginner/1180-lowest-number-and-position.txt) |

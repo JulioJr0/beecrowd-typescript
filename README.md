@@ -14,14 +14,15 @@ A structured collection of algorithmic, mathematical, and data structure problem
 beecrowd-typescript/
 ├── samples/            # Official input test cases grouped by category
 │   ├── 01-beginner/
-│   └── 03-strings/
+│   ├── 03-strings/
+│   └── 04-data-structures-and-libraries/
 ├── src/                # TypeScript solutions grouped by Beecrowd category
 │   ├── 01-beginner/
-│   └── 03-strings/
+│   ├── 03-strings/
+│   └── 04-data-structures-and-libraries/
 ├── package.json
 ├── tsconfig.json
 └── README.md
-```
 
 ## Getting Started
 
@@ -49,13 +50,14 @@ beecrowd-typescript/
    npm run typecheck
    ```
 
-## Solved Problems (14)
+## Solved Problems (15)
 
 ### 01 - Beginner
 
 | # | Problem | Time Complexity | Space Complexity | Solution | Sample Input |
 | :-: | :--- | :-: | :-: | :-: | :-: |
 | 1009 | [Salary with Bonus](https://judge.beecrowd.com/en/problems/view/1009) | $O(1)$ | $O(1)$ | [Code](./src/01-beginner/1009-salary-with-bonus.ts) | [Input](./samples/01-beginner/1009-salary-with-bonus.txt) |
+| 1015 | [Distance Between Two Points](https://judge.beecrowd.com/en/problems/view/1015) | $O(1)$ | $O(1)$ | [Code](./src/01-beginner/1015-distance-between-two-points.ts) | [Input](./samples/01-beginner/1015-distance-between-two-points.txt) |
 | 1021 | [Banknotes and Coins](https://judge.beecrowd.com/en/problems/view/1021) | $O(1)$ | $O(1)$ | [Code](./src/01-beginner/1021-banknotes-and-coins.ts) | [Input](./samples/01-beginner/1021-banknotes-and-coins.txt) |
 | 1042 | [Simple Sort](https://judge.beecrowd.com/en/problems/view/1042) | $O(n \log n)$ | $O(n)$ | [Code](./src/01-beginner/1042-simple-sort.ts) | [Input](./samples/01-beginner/1042-simple-sort.txt) |
 | 1179 | [Array Fill IV](https://judge.beecrowd.com/en/problems/view/1179) | $O(n)$ | $O(1)$ | [Code](./src/01-beginner/1179-array-fill-iv.ts) | [Input](./samples/01-beginner/1179-array-fill-iv.txt) |

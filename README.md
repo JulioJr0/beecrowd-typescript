@@ -51,7 +51,7 @@ beecrowd-typescript/
    npm run typecheck
    ```
 
-## Solved Problems (21)
+## Solved Problems (22)
 
 ### 01 - Beginner
 
@@ -67,6 +67,7 @@ beecrowd-typescript/
 | 1071 | [Sum of Consecutive Odd Numbers I](https://judge.beecrowd.com/en/problems/view/1071) | $O(\|X - Y\|)$ | $O(1)$ | [Code](./src/01-beginner/1071-sum-of-consecutive-odd-numbers-i.ts) | [Input](./samples/01-beginner/1071-sum-of-consecutive-odd-numbers-i.txt) |
 | 1080 | [Highest and Position](https://judge.beecrowd.com/en/problems/view/1080) | $O(N)$ | $O(N)$ | [Code](./src/01-beginner/1080-highest-and-position.ts) | [Input](./samples/01-beginner/1080-highest-and-position.txt) |
 | 1114 | [Fixed Password](https://judge.beecrowd.com/en/problems/view/1114) | $O(N)$ | $O(N)$ | [Code](./src/01-beginner/1114-fixed-password.ts) | [Input](./samples/01-beginner/1114-fixed-password.txt) |
+| 1151 | [Easy Fibonacci](https://judge.beecrowd.com/en/problems/view/1151) | $O(N)$ | $O(N)$ | [Code](./src/01-beginner/1151-easy-fibonacci.ts) | [Input](./samples/01-beginner/1151-easy-fibonacci.txt) |
 | 1179 | [Array Fill IV](https://judge.beecrowd.com/en/problems/view/1179) | $O(n)$ | $O(1)$ | [Code](./src/01-beginner/1179-array-fill-iv.ts) | [Input](./samples/01-beginner/1179-array-fill-iv.txt) |
 | 1180 | [Lowest Number and Position](https://judge.beecrowd.com/en/problems/view/1180) | $O(n)$ | $O(n)$ | [Code](./src/01-beginner/1180-lowest-number-and-position.ts) | [Input](./samples/01-beginner/1180-lowest-number-and-position.txt) |
 | 1478 | [Square Matrix II](https://judge.beecrowd.com/en/problems/view/1478) | $O(n^2)$ | $O(n)$ | [Code](./src/01-beginner/1478-square-matrix-ii.ts) | [Input](./samples/01-beginner/1478-square-matrix-ii.txt) |
